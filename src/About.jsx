@@ -17,10 +17,7 @@ function About() {
                         About ME
                     </p>
                     <p className="mt-5 pl-2 text-lg leading-relaxed text-center">
-                        I’m Haris, a web developer passionate about creating responsive and user-friendly websites.
-                        I love turning ideas into simple, elegant web solutions using modern tools like React and
-                        Tailwind CSS. Beyond coding, I constantly explore new tools and frameworks to improve my
-                        skills and deliver high-quality results for every project I work on.
+                        Hi, I’m Haris, a Software Engineering student and Web Developer. I’m passionate  and enjoy working with HTML, CSS, JavaScript, React.js, and Tailwind CSS. I focus on building clean, functional websites and constantly improving my skills through new projects.I love turning ideas into responsive, interactive websites using modern web technologies.
                     </p>
                 </div>
             </div>
@@ -35,10 +32,7 @@ function About() {
                         About ME
                     </p>
                     <p className="pl-15 mt-5 text-xl leading-loose">
-                        I’m Haris, a web developer passionate about creating responsive and user-friendly websites.
-                        I love turning ideas into simple, elegant web solutions using modern tools like React and
-                        Tailwind CSS. Beyond coding, I constantly explore new tools and frameworks to improve my
-                        skills and deliver high-quality results for every project I work on.
+                        Hi, I’m Haris, a Software Engineering student and Web Developer. I’m passionate  and enjoy working with HTML, CSS, JavaScript, React.js, and Tailwind CSS. I focus on building clean, functional websites and constantly improving my skills through new projects.I love turning ideas into responsive, interactive websites using modern web technologies.
                     </p>
                 </div>
             </div>

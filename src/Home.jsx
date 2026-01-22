@@ -32,7 +32,7 @@ function Home() {
             And I'm a Frontend Developer
           </div>
           <div className="text-lg mt-4">
-            I'm a passionate developer and designer creating modern, responsive web applications.
+            I'm a passionate Software Engineer and Web developer creating modern, responsive web applications.
           </div>
 
           <div className="mt-6 flex gap-4 justify-center">
@@ -62,7 +62,7 @@ function Home() {
             And I'm a Frontend Developer
           </div>
           <div className="px-20 text-xl mt-3">
-            I'm a passionate developer and designer creating modern, responsive web applications.
+            I'm a passionate Software Engineer and Web developer creating modern, responsive web applications.
           </div>
 
           <div className="px-20 mt-10">
