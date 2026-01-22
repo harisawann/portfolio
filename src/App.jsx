@@ -10,12 +10,13 @@ function App() {
 
   return (
     <>
-      <Header />
+
       <Routes>
-        <Route path="/home" element={<Home />} />
-        <Route path="/project" element={<Project />} />
-        <Route path="/technologies" element={<Tech />} />
-        <Route path="/about" element={<About />} />
+        <Route path="/" element={<><Header /> <Home /></>} />
+        <Route path="/home" element={<><Header /> <Home /></>} />
+        <Route path="/project" element={<><Header /><Project /></>} />
+        <Route path="/technologies" element={<><Header /><Tech /></>} />
+        <Route path="/about" element={<><Header /><About /></>} />
       </Routes>
     </>
   );

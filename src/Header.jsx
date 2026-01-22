@@ -1,5 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import Home from './Home';
+import Project from './Project';
+import Tech from './Tech';
+import About from './About';
 
 const navbarItem =
     "lg:cursor-pointer lg:text-xl lg:relative lg:transition lg:duration-200 lg:ease-linear lg:hover:-translate-y-1 lg:hover:scale-110 lg:after:absolute lg:after:left-0 lg:after:-bottom-1 lg:after:h-[2px] lg:after:w-0 lg:after:bg-black lg:after:transition-all lg:after:duration-200 lg:hover:after:w-full text-2xl my-2";
@@ -36,10 +40,10 @@ function Header() {
                 {menu && (
                     <div className="lg:hidden absolute top-[80px] bg-[#184e77] h-[calc(100vh-80px)] w-full px-10 py-5">
                         <div className={navbarItem}
-                        onClick={()=>setMenu(!menu)}><Link to="/home">Home</Link></div>
-                        <div className={navbarItem} onClick={()=>setMenu(!menu)}><Link to="/project">Projects</Link></div>
-                        <div className={navbarItem} onClick={()=>setMenu(!menu)}><Link to="/technologies">Technologies</Link></div>
-                        <div className={navbarItem} onClick={()=>setMenu(!menu)}><Link to="/about">About me</Link></div>
+                            onClick={() => setMenu(!menu)}><Link to="/home">Home</Link></div>
+                        <div className={navbarItem} onClick={() => setMenu(!menu)}><Link to="/project">Projects</Link></div>
+                        <div className={navbarItem} onClick={() => setMenu(!menu)}><Link to="/technologies">Technologies</Link></div>
+                        <div className={navbarItem} onClick={() => setMenu(!menu)}><Link to="/about">About me</Link></div>
                     </div>
                 )}
             </>
@@ -60,7 +64,11 @@ function Header() {
         );
     }
 
-    return isMobile ? phone() : pc();
+    return (
+        <>
+            {isMobile ? phone() : pc()}            
+        </>
+    )
 }
 
 export default Header;
