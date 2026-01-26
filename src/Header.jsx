@@ -21,6 +21,10 @@ function Header() {
         return () => window.removeEventListener('resize', resize);
     }, []);
 
+    useEffect(() => {
+        document.body.style.overflow = 'hidden'        
+    })
+
     function phone() {
         return (
             <>

@@ -10,7 +10,6 @@ function App() {
 
   return (
     <>
-
       <Routes>
         <Route path="/" element={<><Header /> <Home /></>} />
         <Route path="/home" element={<><Header /> <Home /></>} />
