@@ -21,9 +21,7 @@ function Header() {
         return () => window.removeEventListener('resize', resize);
     }, []);
 
-    useEffect(() => {
-        document.body.style.overflow = 'hidden'        
-    })
+
 
     function phone() {
         return (
@@ -31,7 +29,15 @@ function Header() {
                 <div className={header}>
                     <div
                         className="text-4xl ml-2 cursor-pointer lg:hidden"
-                        onClick={() => setMenu(prev => !prev)}
+                        onClick={() => {
+                            setMenu(prev => {
+                                const next = !prev
+                                document.body.style.overflow = next ? 'hidden' : 'auto'
+                                window.scrollTo(0, 0)
+                                return next
+                            })
+                        }}
+
                     >
                         ☰
                     </div>
@@ -70,7 +76,7 @@ function Header() {
 
     return (
         <>
-            {isMobile ? phone() : pc()}            
+            {isMobile ? phone() : pc()}
         </>
     )
 }
